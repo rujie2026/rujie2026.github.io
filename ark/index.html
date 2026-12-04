@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情緒來的時候，你是方舟上的誰？｜如姐</title>
+<style>
+:root{--bg:#f4efe6;--ink:#3b2f26;--muted:#76644c;--gold:#8f7448;--line:#cbb994}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;line-height:1.8;min-height:100vh;text-align:center;text-wrap:balance}
+main{max-width:440px;margin:0 auto;padding-bottom:48px}
+.pad{padding:0 36px}
+header{padding:26px 0 20px}
+header img{display:block;width:128px;margin:0 auto 6px}
+.m{font:10px Menlo,Consolas,monospace;letter-spacing:.38em;color:var(--gold);text-transform:uppercase}
+.hero{overflow:hidden;aspect-ratio:928/1152}
+.hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center bottom;animation:push 24s ease-out both}
+.hero.short{aspect-ratio:1/1}
+@keyframes push{from{transform:scale(1)}to{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}}
+h1{font-size:23px;font-weight:300;letter-spacing:.2em;margin-top:32px;line-height:1.9}
+h2{font-size:21px;font-weight:300;letter-spacing:.08em;margin:40px 0 26px;line-height:1.9;outline:none}
+h1:focus{outline:none}
+.hr{width:28px;height:1px;background:var(--line);margin:18px auto}
+.sub{color:var(--muted);font-size:15px;letter-spacing:.08em}
+a.row{display:flex;align-items:baseline;gap:14px;text-align:left;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding:16px 0;font-size:15px;letter-spacing:.04em}
+a.row em{font:italic 16px Didot,Georgia,serif;color:var(--gold)}
+a.row b{margin-left:auto;font-weight:300;color:var(--gold)}
+button,a.btn{display:block;width:100%;font:inherit;font-size:16px;letter-spacing:.06em;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);padding:17px 4px;cursor:pointer;text-align:left;text-decoration:none}
+button:hover,button:focus-visible{background:#ebe3d4;outline:none}
+button.primary,a.btn.primary{background:#3b2f26;color:#f3e7cc;border:0;text-align:center;letter-spacing:.4em;margin-top:30px}
+button.primary:hover,button.primary:focus-visible{background:#54432f}
+button.plain,a.plain{display:block;border:0;text-align:center;color:var(--gold);font-size:14px;margin-top:14px;text-decoration:none}
+.prog{height:1px;background:var(--line);margin-top:16px}
+.prog i{display:block;height:3px;margin-top:-1px;background:#3b2f26}
+.sec{text-align:left;border-top:1px solid var(--line);padding:20px 0}
+.sec b{display:block;font-weight:300;font-size:13px;letter-spacing:.24em;color:var(--gold);margin-bottom:6px}
+.note{font-size:12px;color:var(--muted);margin-top:28px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<script>
+// Podcast 節目頁網址：確定後填在引號裡，結果頁才會出現「聽如姐的故事」按鈕
+const PODCAST_URL = "";
+const HEAD = '<header><img src="../logo.png" alt="如姐"><p class="m">AI Life Radio</p></header>';
+const TITLE = "情緒來的時候，你是方舟上的誰？";
+
+// 每題選項順序固定為：工匠、鴿子、烏鴉、大水
+const Q = [
+ ["朋友哭著打給你，你第一個反應？",["幫他想辦法","先聽他說完","想晚點再回","跟著激動起來"]],
+ ["同一件事，已經安慰他第三次了，你心裡想？",["直接給他步驟吧","他可能還需要時間","找別人幫忙好了","到底要我怎樣"]],
+ ["家人跟你抱怨很累，你會？",["重新安排分工","問他還好嗎","找件事情走開","我也很累啊"]],
+ ["自己難過的時候，你通常？",["找原因、列解法","找人說一說","讓自己忙起來","整天被它帶著走"]],
+ ["晚上躺下來還在想那件事，你會？",["想明天要怎麼處理","禱告，或傳訊息給信任的人","滑手機，不去想","越想越氣、越想越難過"]]
+];
+const R = [
+ {name:"方舟工匠",why:"挪亞照著神的吩咐，一步一步把方舟造出來。你像他一樣，習慣用行動處理事情。",line:"心裡有事的時候，你會先想辦法解決。",good:"可靠、有效率，事情交給你很安心。",stuck:"對方話還沒說完，你已經在給辦法了，他會覺得你沒有聽懂他的心情。",verse:"挪亞就這樣行。凡神所吩咐的，他都照樣行了。",ref:"創世記 6:22",try:"給辦法之前，先說一句：「你一定很難受。」"},
+ {name:"鴿子",why:"洪水快退的時候，鴿子出去又回來，叼回一片橄欖葉，帶來好消息。你像牠，會回到人身邊，帶來安慰。",line:"心裡有事的時候，你會先陪著，再慢慢想辦法。",good:"願意聽、懂得陪，人在你旁邊會放鬆。",stuck:"別人的煩惱你全部放在自己心上，時間久了自己很累。",verse:"凡勞苦擔重擔的人可以到我這裡來，我就使你們得安息。",ref:"馬太福音 11:28",try:"陪他，但把重擔交給神，不用全部自己扛。"},
+ {name:"烏鴉",why:"挪亞放出去的烏鴉，一直在外面飛來飛去。你也像牠，心裡一煩，就想先離開一下。",line:"心裡有事的時候，你會先躲開，去忙別的。",good:"不容易被情緒捲走，能保持距離看事情。",stuck:"說等一下再談，後來卻沒有再回來談。事情沒解決，對方也以為你不在乎。",verse:"你們眾民當時時倚靠他，在他面前傾心吐意；神是我們的避難所。",ref:"詩篇 62:8",try:"要離開前先跟對方說：「我需要十分鐘，等一下回來跟你談。」時間到了，真的回去找他。"},
+ {name:"大水",why:"就像洪水一下子淹上來。你的情緒一來，也是又快又滿。",line:"心裡有事的時候，情緒一下子就上來了。",good:"感受真實、情感豐富，不假裝沒事。",stuck:"在氣頭上或難過的時候把話說出口，事後才後悔。",verse:"生氣卻不要犯罪；不可含怒到日落。",ref:"以弗所書 4:26",try:"先停一下，分清楚是生氣、嫉妒、害怕，還是受傷。"}
+];
+
+const app = document.getElementById("app");
+let answers = [];
+
+function show(html){
+  app.innerHTML = html;
+  window.scrollTo(0,0);
+  const h = app.querySelector("h1,h2");
+  if(h){h.tabIndex=-1;h.focus({preventScroll:true});}
+}
+function home(){
+  answers = [];
+  show(`${HEAD}
+  <div class="hero short"><img src="../hero.jpg" alt="如姐娃娃、毛線收音機與麥克風"></div>
+  <div class="pad">
+  <h1>情緒來的時候，<br>你是方舟上的誰？</h1>
+  <div class="hr"></div>
+  <p class="sub">5 題，大約 1 分鐘<br>憑第一直覺選就好</p>
+  <button class="primary" id="start">開始</button>
+  <p class="note">自我觀察的小遊戲，不是心理測驗或診斷。<br>不收集任何個人資料。</p>
+  <a class="plain" href="../index.html">看更多互動</a>
+  </div>`);
+  document.getElementById("start").onclick = question;
+}
+function question(){
+  const i = answers.length;
+  const [q,opts] = Q[i];
+  show(`${HEAD}<div class="pad">
+  <p class="m">Question ${i+1} / ${Q.length}</p>
+  <div class="prog"><i style="width:${(i+1)/Q.length*100}%"></i></div>
+  <h2>${q}</h2>
+  ${opts.map((o,k)=>`<button data-k="${k}">${o}</button>`).join("")}
+  <button class="plain" id="back">${i?"上一題":"回首頁"}</button></div>`);
+  app.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{
+    answers.push(Number(b.dataset.k));
+    answers.length < Q.length ? question() : result();
+  });
+  document.getElementById("back").onclick=()=>{ if(i){answers.pop();question();} else home(); };
+}
+// 次數最多的類型；同分時看第 5 題，第 5 題不在同分名單就取最後選到的那一型
+function pick(a){
+  const n=[0,0,0,0];
+  a.forEach(k=>n[k]++);
+  const max=Math.max(...n);
+  return [...a].reverse().find(k=>n[k]===max);
+}
+function result(){
+  const r = R[pick(answers)];
+  show(`${HEAD}<div class="pad">
+  <p class="m">你在方舟上是</p>
+  <h1>${r.name}</h1>
+  <div class="hr"></div>
+  <p class="sub">${r.line}</p>
+  <div style="margin-top:28px">
+  <div class="sec"><b>為什麼叫${r.name}</b>${r.why}</div>
+  <div class="sec"><b>你的優點</b>${r.good}</div>
+  <div class="sec"><b>容易卡住的地方</b>${r.stuck}</div>
+  <div class="sec"><b>${r.ref}</b>「${r.verse}」</div>
+  <div class="sec"><b>這週的小練習</b>${r.try}</div>
+  </div>
+  ${PODCAST_URL?`<a class="btn primary" href="${PODCAST_URL}" target="_blank" rel="noopener">聽如姐的故事</a>`:""}
+  <button class="primary" id="share">分享給朋友</button>
+  <button class="plain" id="again">再玩一次</button>
+  <a class="plain" href="../index.html">看更多互動</a>
+  <p class="note">平凡的日子裡，總藏著不平凡的恩典。</p></div>`);
+  document.getElementById("again").onclick = home;
+  document.getElementById("share").onclick = async e=>{
+    const text = `我在方舟上是「${r.name}」！${TITLE}`;
+    const url = location.protocol.startsWith("http") ? location.href : "";
+    try{
+      if(navigator.share) await navigator.share(url?{title:TITLE,text,url}:{title:TITLE,text});
+      else { await navigator.clipboard.writeText(`${text} ${url}`.trim()); e.target.textContent="已複製，貼給朋友吧"; }
+    }catch(err){ if(err.name!=="AbortError") e.target.textContent="無法自動分享，請截圖傳給朋友"; }
+  };
+}
+home();
+</script>
+</body>
+</html>
