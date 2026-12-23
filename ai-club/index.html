@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 影音社｜手機講義</title>
+<style>
+:root{--bg:#f4efe6;--ink:#3b2f26;--muted:#76644c;--gold:#8f7448;--line:#cbb994}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;line-height:1.8;min-height:100vh;text-align:center;text-wrap:balance}
+main{max-width:440px;margin:0 auto;padding-bottom:48px}
+.pad{padding:0 36px}
+header{padding:26px 0 20px}
+header img{display:block;width:128px;margin:0 auto 6px}
+.m{font:10px Menlo,Consolas,monospace;letter-spacing:.38em;color:var(--gold);text-transform:uppercase}
+.hero{overflow:hidden;aspect-ratio:928/1152}
+.hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center bottom;animation:push 24s ease-out both}
+.hero.short{aspect-ratio:1/1}
+@keyframes push{from{transform:scale(1)}to{transform:scale(1.07)}}
+@media (prefers-reduced-motion:reduce){.hero img{animation:none}}
+h1{font-size:23px;font-weight:300;letter-spacing:.2em;margin-top:32px;line-height:1.9}
+h2{font-size:21px;font-weight:300;letter-spacing:.08em;margin:40px 0 26px;line-height:1.9;outline:none}
+h1:focus{outline:none}
+.hr{width:28px;height:1px;background:var(--line);margin:18px auto}
+.sub{color:var(--muted);font-size:15px;letter-spacing:.08em}
+a.row{display:flex;align-items:baseline;gap:14px;text-align:left;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding:16px 0;font-size:15px;letter-spacing:.04em}
+a.row em{font:italic 16px Didot,Georgia,serif;color:var(--gold)}
+a.row b{margin-left:auto;font-weight:300;color:var(--gold)}
+button,a.btn{display:block;width:100%;font:inherit;font-size:16px;letter-spacing:.06em;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);padding:17px 4px;cursor:pointer;text-align:left;text-decoration:none}
+button:hover,button:focus-visible{background:#ebe3d4;outline:none}
+button.primary,a.btn.primary{background:#3b2f26;color:#f3e7cc;border:0;text-align:center;letter-spacing:.4em;margin-top:30px}
+button.primary:hover,button.primary:focus-visible{background:#54432f}
+button.plain,a.plain{display:block;border:0;text-align:center;color:var(--gold);font-size:14px;margin-top:14px;text-decoration:none}
+.prog{height:1px;background:var(--line);margin-top:16px}
+.prog i{display:block;height:3px;margin-top:-1px;background:#3b2f26}
+.sec{text-align:left;border-top:1px solid var(--line);padding:20px 0}
+.sec b{display:block;font-weight:300;font-size:13px;letter-spacing:.24em;color:var(--gold);margin-bottom:6px}
+.note{font-size:12px;color:var(--muted);margin-top:28px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+<main>
+  <header><img src="../logo.png" alt="如姐"><p class="m">AI Media Club</p></header>
+  <div class="pad">
+    <h1>AI 影音社<br>手機講義</h1>
+    <div class="hr"></div>
+    <p class="sub">橄欖樹靈糧堂</p>
+    <!-- 新增課程：複製下面這行往上貼，改堂數、資料夾名稱和標題 -->
+    <a class="row" href="03/"><em>03</em><span>Google Flow 12秒做一個羊年新春賀片<br><small>2026/12/26</small></span><b>→</b></a>
+    <a class="plain" href="../">← 回如姐互動小天地</a>
+  </div>
+</main>
+</body>
+</html>
