@@ -1,57 +1,17 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>如姐互動小天地</title>
-<style>
-:root{--bg:#f4efe6;--ink:#3b2f26;--muted:#76644c;--gold:#8f7448;--line:#cbb994}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;line-height:1.8;min-height:100vh;text-align:center;text-wrap:balance}
-main{max-width:440px;margin:0 auto;padding-bottom:48px}
-.pad{padding:0 36px}
-header{padding:26px 0 20px}
-header img{display:block;width:128px;margin:0 auto 6px}
-.m{font:10px Menlo,Consolas,monospace;letter-spacing:.38em;color:var(--gold);text-transform:uppercase}
-.hero{overflow:hidden;aspect-ratio:928/1152}
-.hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center bottom;animation:push 24s ease-out both}
-.hero.short{aspect-ratio:1/1}
-@keyframes push{from{transform:scale(1)}to{transform:scale(1.07)}}
-@media (prefers-reduced-motion:reduce){.hero img{animation:none}}
-h1{font-size:23px;font-weight:300;letter-spacing:.2em;margin-top:32px;line-height:1.9}
-h2{font-size:21px;font-weight:300;letter-spacing:.08em;margin:40px 0 26px;line-height:1.9;outline:none}
-h1:focus{outline:none}
-.hr{width:28px;height:1px;background:var(--line);margin:18px auto}
-.sub{color:var(--muted);font-size:15px;letter-spacing:.08em}
-a.row{display:flex;align-items:baseline;gap:14px;text-align:left;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding:16px 0;font-size:15px;letter-spacing:.04em}
-a.row em{font:italic 16px Didot,Georgia,serif;color:var(--gold)}
-a.row b{margin-left:auto;font-weight:300;color:var(--gold)}
-button,a.btn{display:block;width:100%;font:inherit;font-size:16px;letter-spacing:.06em;background:transparent;color:var(--ink);border:0;border-bottom:1px solid var(--line);padding:17px 4px;cursor:pointer;text-align:left;text-decoration:none}
-button:hover,button:focus-visible{background:#ebe3d4;outline:none}
-button.primary,a.btn.primary{background:#3b2f26;color:#f3e7cc;border:0;text-align:center;letter-spacing:.4em;margin-top:30px}
-button.primary:hover,button.primary:focus-visible{background:#54432f}
-button.plain,a.plain{display:block;border:0;text-align:center;color:var(--gold);font-size:14px;margin-top:14px;text-decoration:none}
-.prog{height:1px;background:var(--line);margin-top:16px}
-.prog i{display:block;height:3px;margin-top:-1px;background:#3b2f26}
-.sec{text-align:left;border-top:1px solid var(--line);padding:20px 0}
-.sec b{display:block;font-weight:300;font-size:13px;letter-spacing:.24em;color:var(--gold);margin-bottom:6px}
-.note{font-size:12px;color:var(--muted);margin-top:28px;letter-spacing:.06em}
-</style>
-</head>
-<body>
-<main>
-  <header><img src="logo.png" alt="如姐"><p class="m">AI Life Radio</p></header>
-  <div class="hero"><img src="hero.jpg" alt="如姐娃娃、毛線收音機、麥克風、紙飛機和毛線球的靜物照"></div>
-  <div class="pad">
-    <h1>如姐互動小天地</h1>
-    <div class="hr"></div>
-    <!-- 新增測驗：複製下面這行往下貼，改編號、資料夾名稱和標題 -->
-    <a class="row" href="ark/index.html"><em>01</em><span>情緒來的時候，你是方舟上的誰？</span><b>→</b></a>
-    <h2>AI 影音社</h2>
-    <a class="row" href="ai-club/"><em>♪</em><span>手機講義（課程清單）</span><b>→</b></a>
-    <p class="m" style="margin-top:30px">On Air ・ Wed 20:00</p>
-    <p class="note">平凡的日子裡，總藏著不平凡的恩典。</p>
-  </div>
-</main>
-</body>
-</html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>如姐互動小天地</title><style>*{box-sizing:border-box;margin:0;padding:0}:root{--bg:#f4efe6;--ink:#3b2f26;--muted:#76644c;--gold:#8f7448;--line:#cbb994}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;line-height:1.7;text-align:center}
+main{max-width:440px;margin:0 auto;padding-bottom:48px}header{padding:22px 0 16px}header img{display:block;width:120px;margin:0 auto 4px}
+.m{font:10px Menlo,Consolas,monospace;letter-spacing:.38em;color:var(--gold)}a{color:inherit;text-decoration:none}.pad{padding:0 20px}
+h1{font-size:23px;font-weight:300;letter-spacing:.18em;margin:24px 0 18px}.back{display:block;text-align:left;padding:0 20px;color:var(--gold);font-size:15px}
+.door{display:flex;align-items:center;gap:14px;text-align:left;background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+.door.hot{border:2px solid var(--gold)}.door .t{width:64px;height:64px;border-radius:10px;overflow:hidden;flex:none;background:#e4dccd;display:flex;align-items:center;justify-content:center;font-size:30px;color:var(--gold)}.door .t img{width:100%;height:100%;object-fit:cover;object-position:top}
+.door b{display:block;font-size:18px;font-weight:600}.door span{font-size:13px;color:var(--muted)}.door em{margin-left:auto;font-style:normal;color:var(--gold)}.hero{aspect-ratio:928/1152;overflow:hidden}.hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center bottom}.air{border-top:1px solid var(--line);margin-top:24px;padding:16px 0 12px;letter-spacing:.4em;color:var(--gold);font-size:14px}.plat{display:flex;justify-content:center;gap:10px}.plat a{width:44px;height:44px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center}.note{font-size:13px;color:var(--muted);margin-top:18px}</style></head>
+<body><main><header><a href="index.html"><img src="logo.png" alt="如姐"></a><p class="m">AI LIFE RADIO</p></header>
+<div class="hero"><img src="hero.jpg" alt="如姐娃娃、毛線收音機、麥克風、紙飛機和毛線球的靜物照"></div>
+<div class="pad"><h1>如姐互動小天地</h1>
+<a class="door hot" href="bible/index.html"><div class="t"><img src="bible/genesis/02.jpg" alt=""></div><div><b>聖經讀經圖卡</b><span>66 卷・一章一張</span></div><em>→</em></a>
+<a class="door " href="ai-club/index.html"><div class="t">♪</div><div><b>AI 影音社</b><span>手機講義・課程清單</span></div><em>→</em></a>
+<a class="door " href="play/index.html"><div class="t">✦</div><div><b>如姐遊樂園</b><span>玩遊戲・測心情</span></div><em>→</em></a>
+<div class="air">ON AIR</div><nav class="plat"><a href="https://www.facebook.com/rujie.2026" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="#f4efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-1.5A3.5 3.5 0 0 0 10 6.5V21M7 12h7"/></svg></a><a href="https://www.instagram.com/rujie.2026/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="#f4efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></a><a href="https://www.tiktok.com/@rujie2026" target="_blank" rel="noopener" aria-label="抖音" title="抖音"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="#f4efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3v12.5a4 4 0 1 1-4-4M13 3c.5 3 2.5 5 6 5"/></svg></a><a href="https://www.threads.com/@rujie.2026" target="_blank" rel="noopener" aria-label="脆 Threads" title="脆 Threads"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="#f4efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M15.5 8.5v5a2.7 2.7 0 0 0 5.5 0V12a9 9 0 1 0-4 7.5"/></svg></a><a href="https://www.youtube.com/@rujie.2026" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="#f4efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="#f4efe6"/></svg></a><a href="https://player.soundon.fm/p/043b5f8d-3ced-43c7-b4b2-162908f5504f" target="_blank" rel="noopener" aria-label="Podcast" title="Podcast"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="#f4efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></a></nav><p class="note">平凡的日子裡，總藏著不平凡的恩典。</p></div>
+</main></body></html>
