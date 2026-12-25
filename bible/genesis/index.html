@@ -42,7 +42,9 @@ if(e.key=='ArrowLeft'){e.preventDefault();go(cur-1)}else if(e.key=='ArrowRight')
 else if(e.key=='Escape'){if(pick.hidden)history.back();else pick.hidden=true}});
 addEventListener('resize',function(){if(!lb.hidden)go(cur)});
 addEventListener('popstate',hide);
-addEventListener('load',function(){for(var i=0;i<4;i++)load(i)});
+function fill(){for(var n=0;n<cards.length;n++){var i=(cur+n)%cards.length,m=slides[i];if(!m.getAttribute('src')){
+var next=function(){m.removeEventListener('load',next);m.removeEventListener('error',next);fill()};m.addEventListener('load',next);m.addEventListener('error',next);load(i);return}}}
+addEventListener('load',function(){fill();fill()});
 })();
 </script>
 </main></body></html>
