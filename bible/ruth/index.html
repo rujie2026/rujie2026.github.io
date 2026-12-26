@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>路得記｜聖經圖卡</title><style>*{box-sizing:border-box;margin:0;padding:0}:root{--bg:#f4efe6;--ink:#3b2f26;--muted:#76644c;--gold:#8f7448;--line:#cbb994}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;line-height:1.7;text-align:center}
+main{max-width:440px;margin:0 auto;padding-bottom:48px}header{padding:22px 0 16px}header img{display:block;width:120px;margin:0 auto 4px}
+.m{font:10px Menlo,Consolas,monospace;letter-spacing:.38em;color:var(--gold)}a{color:inherit;text-decoration:none}.pad{padding:0 20px}
+h1{font-size:23px;font-weight:300;letter-spacing:.18em;margin:24px 0 18px}.back{display:block;text-align:left;padding:0 20px;color:var(--gold);font-size:15px}
+.door{display:flex;align-items:center;gap:14px;text-align:left;background:#fffdf9;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+.door.hot{border:2px solid var(--gold)}.door .t{width:64px;height:64px;border-radius:18px;overflow:hidden;flex:none;background:#e4dccd;display:flex;align-items:center;justify-content:center;font-size:30px;color:var(--gold)}.door .t img{width:100%;height:100%;object-fit:cover;object-position:top}
+.door b{display:block;font-size:18px;font-weight:600}.door span{font-size:13px;color:var(--muted)}.door em{margin-left:auto;font-style:normal;color:var(--gold)}.over{border:2px dashed var(--gold);border-radius:12px;aspect-ratio:2/3;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:19px;color:var(--muted)}.over small,.wait small{font-size:12px}.g{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;margin-top:6px}.c{display:flex;width:100%;aspect-ratio:2/3;border:0;background:#e4dccd;border-radius:10px;overflow:hidden;padding:0}button.c{cursor:pointer}.c img{width:100%;height:100%;object-fit:cover}.wait{flex-direction:column;align-items:center;justify-content:center;color:#8d7f69}figcaption{font-size:13px;margin-top:6px;line-height:1.5}figcaption b{display:block}#lb{position:fixed;inset:0;background:#2b231d;z-index:9}#lb[hidden],#pick[hidden]{display:none}#track{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior:contain;scrollbar-width:none}#track::-webkit-scrollbar{display:none}.s{flex:0 0 100%;height:100%;padding:60px 6px 12px;display:flex;align-items:center;justify-content:center;scroll-snap-align:start;scroll-snap-stop:always}.s{position:relative}.s::before{content:"圖片載入中…";position:absolute;left:0;right:0;top:50%;color:#cbb994;font-size:15px}.s.ok::before{content:none}.s.err::before{content:"沒載到，點一下重試"}.s img{position:relative;display:block;width:100%;height:100%;object-fit:contain}#x,#pos,.ar{position:absolute;border:0;background:#f4efe6;color:var(--ink);font-family:inherit;cursor:pointer;height:44px}#x{top:8px;right:10px;width:44px;border-radius:50%;font-size:20px}#pos{top:8px;left:50%;transform:translateX(-50%);border-radius:22px;padding:0 18px;font-size:15px;white-space:nowrap}.ar{top:50%;margin-top:-22px;width:44px;border-radius:50%;font-size:26px;opacity:.85}#prev{left:10px}#next{right:10px}.ar:disabled{display:none}@media (hover:none){.ar{display:none}}#pick{position:absolute;top:60px;left:50%;transform:translateX(-50%);width:min(340px,94%);max-height:calc(100% - 76px);overflow:auto;background:#fffdf9;border-radius:14px;padding:10px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}#pick button{border:1px solid var(--line);background:#fffdf9;color:var(--ink);border-radius:10px;height:44px;font-size:15px;font-family:inherit}#pick .all{grid-column:1/-1}#pick button[aria-current=true]{background:var(--ink);color:#fff}</style></head>
+<body><main><header><a href="../../index.html"><img src="../../logo.png" alt="如姐"></a><p class="m">AI LIFE RADIO</p></header>
+<a class="back" href="../index.html">← 書卷清單</a><h1>路得記</h1><div class="pad"><button class="c" data-src="00_v1.webp" data-alt="路得記總覽卡"><img src="00_v1.webp" onerror="this.onerror=null;this.src='00_v1.webp'" alt="路得記總覽卡"></button></div>
+<div style="display:none"><figure id="c1"><button class="c" data-src="01_v1.webp" data-alt="路得記第 1 章圖卡"></button><figcaption><b>第 1 章</b>你去哪裡，我也去哪裡</figcaption></figure><figure id="c2"><button class="c" data-src="02_v1.webp" data-alt="路得記第 2 章圖卡"></button><figcaption><b>第 2 章</b>撿麥穗遇見恩人</figcaption></figure><figure id="c3"><button class="c" data-src="03_v1.webp" data-alt="路得記第 3 章圖卡"></button><figcaption><b>第 3 章</b>鼓起勇氣開口</figcaption></figure><figure id="c4"><button class="c" data-src="04_v1.webp" data-alt="路得記第 4 章圖卡"></button><figcaption><b>第 4 章</b>苦盡甘來有了家</figcaption></figure></div>
+<div id="lb" hidden><div id="track"></div>
+<button id="pos" aria-label="選章節"></button><button id="x" aria-label="關閉">✕</button>
+<button class="ar" id="prev" aria-label="上一張">‹</button><button class="ar" id="next" aria-label="下一張">›</button>
+<div id="pick" hidden></div></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},lb=$('lb'),track=$('track'),pos=$('pos'),pick=$('pick'),cur=0;
+var cards=[].slice.call(document.querySelectorAll('button.c'));
+var nums=cards.map(function(b){var f=b.closest('figure');return f?+f.id.slice(1):0});
+var slides=cards.map(function(b,k){
+var d=document.createElement('div');d.className='s';var m=document.createElement('img');m.alt=b.dataset.alt;d.appendChild(m);track.appendChild(d);
+m.onload=function(){d.className='s ok'};m.onerror=function(){if(!backup(k))d.className='s err'};
+d.onclick=function(){if(d.className=='s err'){d.className='s';m.src=b.dataset.src+'?r='+Date.now()}};
+var j=document.createElement('button');j.textContent=nums[k]||'總覽';if(!nums[k])j.className='all';j.onclick=function(){pick.hidden=true;go(k)};pick.appendChild(j);return m});
+var CDN='';
+function load(i){if(i<0||i>=cards.length)return;var m=slides[i];if(m.getAttribute('src'))return;m.src=CDN+cards[i].dataset.src;
+setTimeout(function(){if(!m.naturalWidth)backup(i)},10000)}
+function backup(i){var m=slides[i];if(m.dataset.bk)return false;m.dataset.bk=1;m.parentNode.className='s';m.src=cards[i].dataset.src;return true}
+function show(k){cur=k;
+for(var i=k-2;i<=k+4;i++)load(i);
+pos.textContent=(nums[k]?'第 '+nums[k]+' 章／4':'總覽／4 章')+' ▾';
+$('prev').disabled=k==0;$('next').disabled=k==cards.length-1;
+[].forEach.call(pick.children,function(c,i){c.setAttribute('aria-current',i==k)})}
+function go(k){if(k<0||k>=cards.length)return;track.scrollLeft=k*track.clientWidth;show(k)}
+function hide(){lb.hidden=true;pick.hidden=true;document.body.style.overflow=''}
+cards.forEach(function(b,k){b.onclick=function(){lb.hidden=false;document.body.style.overflow='hidden';history.pushState({lb:1},'');go(k)}});
+track.addEventListener('scroll',function(){if(lb.hidden)return;var k=Math.round(track.scrollLeft/track.clientWidth);if(k!=cur&&cards[k])show(k)},{passive:true});
+$('x').onclick=function(){history.back()};
+$('prev').onclick=function(){go(cur-1)};$('next').onclick=function(){go(cur+1)};
+pos.onclick=function(){pick.hidden=!pick.hidden};
+addEventListener('keydown',function(e){if(lb.hidden)return;
+if(e.key=='ArrowLeft'){e.preventDefault();go(cur-1)}else if(e.key=='ArrowRight'){e.preventDefault();go(cur+1)}
+else if(e.key=='Escape'){if(pick.hidden)history.back();else pick.hidden=true}});
+addEventListener('resize',function(){if(!lb.hidden)go(cur)});
+addEventListener('popstate',hide);
+function fill(){for(var n=0;n<cards.length;n++){var i=(cur+n)%cards.length,m=slides[i];if(!m.getAttribute('src')){
+var next=function(){m.removeEventListener('load',next);m.removeEventListener('error',next);fill()};m.addEventListener('load',next);m.addEventListener('error',next);load(i);return}}}
+addEventListener('load',function(){fill();fill();fill();fill()});
+})();
+</script>
+</main></body></html>
